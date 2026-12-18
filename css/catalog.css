@@ -1,0 +1,36 @@
+/* OWNER: Developer A (catalogue)
+   Styles for index.html and product.html only.
+   Use the tokens from base.css (var(--primary), var(--space-4), ...). */
+
+.page-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: var(--space-5);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+#result-count {
+  margin-left: auto;
+  font-size: var(--fs-small);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-5);
+}
+
+.breadcrumb {
+  margin-bottom: var(--space-5);
+  font-size: var(--fs-small);
+}
+
+/* TODO (A): .product-card and its parts, .product-detail layout (see the design mockup) */

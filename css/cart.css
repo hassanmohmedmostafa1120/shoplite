@@ -1,0 +1,48 @@
+/* OWNER: Developer B (cart and checkout)
+   Styles for cart.html only.
+   Use the tokens from base.css (var(--primary), var(--space-4), ...). */
+
+.cart-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-6);
+  margin-top: var(--space-5);
+}
+
+.cart-main {
+  flex: 999 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+#order-summary {
+  flex: 1 1 300px;
+  padding: var(--space-5);
+}
+
+#cart-items {
+  padding: var(--space-2) var(--space-5);
+}
+
+#cart-items:empty {
+  display: none;
+}
+
+#checkout {
+  padding: var(--space-5);
+}
+
+#checkout h2 {
+  margin-bottom: var(--space-4);
+}
+
+#confirmation {
+  margin-top: var(--space-5);
+  padding: var(--space-6);
+  text-align: center;
+}
+
+/* TODO (B): .cart-row, quantity stepper, form grid, payment options (see the design mockup) */
